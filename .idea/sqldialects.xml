@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$USER_HOME$/Desktop/db/NorthwindBP.sql" dialect="MariaDB" />
+    <file url="file://$USER_HOME$/Desktop/db/SP.sql" dialect="MariaDB" />
+    <file url="file://$USER_HOME$/Desktop/db/bd-ejercicio-cascada.sql" dialect="MariaDB" />
+    <file url="file://$USER_HOME$/Desktop/db/console_2.sql" dialect="MariaDB" />
+    <file url="file://$USER_HOME$/Desktop/db/libreriaonline.sql" dialect="MariaDB" />
+    <file url="file://$USER_HOME$/Desktop/db/restaurante2.sql" dialect="MariaDB" />
+    <file url="file://$USER_HOME$/Downloads/TareaJoins.sql" dialect="MariaDB" />
+    <file url="file://$USER_HOME$/Downloads/datos_masivos_universidad.sql" dialect="MariaDB" />
+  </component>
+</project>
